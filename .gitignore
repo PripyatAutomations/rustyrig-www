@@ -1,0 +1,10 @@
+# Generated Debian packaging state; source metadata remains tracked.
+/debian/rustyrig-server-webui/
+/debian/*-dbgsym/
+/debian/tmp/
+/debian/.debhelper/
+/debian/debhelper-build-stamp
+/debian/files
+/debian/*.log
+/debian/*.debhelper
+/debian/*.substvars
